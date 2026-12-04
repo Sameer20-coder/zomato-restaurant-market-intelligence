@@ -1,39 +1,35 @@
+
 # Power BI Dashboard
 
-## Zomato Restaurant Market Intelligence
+## 1. Market Overview
 
-This interactive Power BI dashboard supports restaurant
-market analysis and business decision-making in Bangalore.
+This dashboard provides an overview of the Bangalore restaurant market, including restaurant distribution, customer ratings, pricing, online ordering adoption and cuisine popularity.
 
-## Page 1: Market Overview
+![Market Overview](market_overview.png)
 
-- Total restaurants
-- Average customer rating
-- Median cost for two
-- Online ordering adoption
-- Top 10 locations by restaurant count
-- Cuisine distribution
-- Online ordering and customer engagement analysis
+## 2. Market Opportunity Analysis
 
-## Page 2: Market Opportunities
+This interactive dashboard evaluates restaurant market opportunities based on location, cuisine, pricing, customer ratings and engagement.
 
-- Restaurant distribution by price category
-- Location market opportunity analysis
-- Colour-coded market opportunity assessment
-- Interactive location, cuisine and pricing filters
+![Market Opportunities](market_opportunities.png)
 
-## Technical Implementation
+## Dashboard Features
 
-- Power Query for data transformation
-- Relational data modelling
-- DAX measures and calculated KPIs
-- Interactive slicers
-- Conditional formatting
+- Four key performance indicators (KPIs)
+- Interactive location, cuisine and price filters
+- Restaurant market segmentation
+- Conditional formatting for opportunity assessment
+- DAX measures and relational data modelling
+- Customer engagement and competition analysis
+
+## Tools Used
+
+- Microsoft Power BI
+- Power Query
+- DAX
+- Excel
 
 ## Limitations
 
-Customer ratings and votes are indicators of customer
-engagement, not direct measures of sales or demand.
+Ratings and votes are indicators of customer engagement, not actual sales or profitability. Market opportunity classifications are exploratory.
 
-Dashboard screenshots are provided for portfolio viewing
-without requiring access to the Power BI workspace.
