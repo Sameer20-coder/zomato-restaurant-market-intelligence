@@ -35,7 +35,7 @@ This project transforms historical restaurant data into actionable business insi
 
 ## Dataset
 
-The project uses the Zomato Bangalore Restaurants dataset obtained from Kaggle.
+The project uses the [Zomato Bangalore Restaurants dataset by Himanshu Poddar](https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants), obtained from Kaggle, containing 51,717 original restaurant records.
 
 Following data cleaning and deduplication, the analytical dataset contains 12,478 unique restaurants.
 
@@ -68,6 +68,8 @@ Additional information is available in the [dataset documentation](data/README.m
 | Restaurants Without Online Ordering | 5,918 |
 
 ## Power BI Dashboard
+
+The two report pages are currently available as static screenshots on GitHub. A shareable interactive report link is not yet available.
 
 ### 1. Market Overview
 
@@ -210,13 +212,14 @@ The highest-ranked opportunity identified by the scoring framework was:
 
 ## How to Reproduce the Analysis
 
-1. Download the original Zomato Bangalore Restaurants dataset from Kaggle.
+1. Download the original [Zomato Bangalore Restaurants dataset](https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants) from Kaggle.
 2. Download or clone this repository.
-3. Open the Python notebook in Google Colab.
-4. Upload the original CSV dataset.
+3. Open the [Python notebook](notebooks/Zomato_Restaurant_Market_Analysis.ipynb) in Google Colab.
+4. Upload the original CSV dataset to the Colab session and ensure the notebook input path matches the uploaded file.
 5. Run the notebook sequentially.
 6. Generate the cleaned datasets and SQLite database.
-7. Execute the SQL analysis using the generated database.
+7. Execute the [SQL analysis script](sql/restaurant_market_analysis.sql) using the generated SQLite database (`restaurant_market.db`).
+8. View the [Power BI dashboard previews](dashboard/README.md). The interactive report is not currently included in the repository.
 
 ## Project Limitations
 
